@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://francescarossello8-commits.github.io/orizzonte-aps-savona/sitemap.xml
