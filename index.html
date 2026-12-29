@@ -20,7 +20,13 @@ label{display:block;margin:1rem 0 .4rem;font-weight:bold;font-size:1.15rem}
 input,select,textarea{width:100%;padding:.9rem;border:2px solid #38b6e3;border-radius:12px;box-sizing:border-box;font-size:1.15rem}
 button,.btn{display:inline-block;background:linear-gradient(90deg,#e0005a,#38b6e3);color:#fff;border:0;padding:1.1rem 1.8rem;border-radius:999px;font-size:1.25rem;font-weight:bold;cursor:pointer;text-decoration:none}
 a{color:#e0005a}
-footer{position:relative;z-index:1;text-align:center;padding:2.2rem;background:linear-gradient(90deg,#38b6e3,#ffffff 50%,#e0005a);color:#102a33;font-size:1.15rem}</style></head>
+footer{position:relative;z-index:1;text-align:center;padding:2.2rem;background:linear-gradient(90deg,#38b6e3,#ffffff 50%,#e0005a);color:#102a33;font-size:1.15rem}
+section,.card{position:relative;overflow:hidden}
+section::before,.card::before{content:"";position:absolute;width:150px;height:150px;border-radius:48% 52% 60% 40%/55% 45% 60% 40%;background:radial-gradient(circle at 35% 35%,#38b6e366,#38b6e322 60%,transparent 70%);top:-55px;right:-45px;pointer-events:none}
+section::after,.card::after{content:"";position:absolute;width:110px;height:110px;border-radius:60% 40% 45% 55%/45% 60% 40% 55%;background:radial-gradient(circle at 40% 40%,#e0005a55,#e0005a22 60%,transparent 70%);bottom:-45px;left:-35px;pointer-events:none}
+.card:nth-child(even)::before{background:radial-gradient(circle at 35% 35%,#e0005a66,#e0005a22 60%,transparent 70%)}
+.card:nth-child(even)::after{background:radial-gradient(circle at 40% 40%,#ffb40066,#ffb40022 60%,transparent 70%)}
+</style></head>
 <body><div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0;background:
 radial-gradient(circle at 8% 12%,#38b6e355 0 70px,transparent 71px),
 radial-gradient(circle at 92% 18%,#e0005a44 0 90px,transparent 91px),
