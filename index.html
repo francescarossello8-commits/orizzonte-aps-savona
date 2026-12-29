@@ -66,7 +66,7 @@ radial-gradient(circle at 50% 45%,#ffaa0022 0 120px,transparent 121px)"></div><h
 <button type="button" onclick="var f=document.getElementById('scheda-iscrizione');f.style.display=f.style.display==='block'?'none':'block'">Scheda di iscrizione</button><div id="scheda-iscrizione" style="display:none"><form action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="e1a094bf-9dd4-4d2e-888e-f49950da87f2"><input type="hidden" name="subject" value="Domanda di ammissione a socio ORIZZONTE APS"><input type="hidden" name="from_name" value="Sito ORIZZONTE APS">
 <label>Nome e cognome / Ente</label><input id="nome" name="nome" required>
 <label>Tipo</label><select id="tipo" name="tipo"><option>Persona fisica</option><option>Ente</option></select>
-<label>Codice fiscale <input id="cf" name="codice_fiscale" required maxlength="16" style="text-transform:uppercase"></label><label>Email</label><input id="email" name="email" type="email" required>
+<label>Codice fiscale <input id="cf" name="codice_fiscale" required maxlength="16" style="text-transform:uppercase"></label><label>Indirizzo <input id="indirizzo" name="indirizzo" required placeholder="Via, numero civico, CAP, città"></label><label>Email</label><input id="email" name="email" type="email" required>
 <label>Telefono</label><input id="tel" name="tel">
 <label>Perché vuoi aderire a Orizzonte?</label><textarea id="msg" name="msg" rows="4"></textarea>
 <label><input type="checkbox" required style="width:auto"> Ho letto l'informativa privacy e acconsento al trattamento dei dati per la domanda di ammissione.</label>
