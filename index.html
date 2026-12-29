@@ -62,7 +62,7 @@ radial-gradient(circle at 50% 45%,#ffaa0022 0 120px,transparent 121px)"></div><h
 <div class="card"><h3>Il logo Orizzonte</h3><p><svg width="90" height="50" viewBox="0 0 90 50" fill="none" stroke="#00b3b8" stroke-width="2"><path d="M5 30Q25 8 45 28Q65 8 85 30"/></svg></p><p>Tramonto sul mare, gabbiani e due artisti che dipingono il nome dell'associazione.</p></div>
 </div><p><svg width="120" height="40" viewBox="0 0 120 40" fill="none" stroke="#00b3b8" stroke-width="2"><path d="M0 20Q15 5 30 20T60 20T90 20T120 20"/></svg> <svg width="120" height="40" viewBox="0 0 120 40" fill="none" stroke="#00b3b8" stroke-width="2"><path d="M0 20Q15 5 30 20T60 20T90 20T120 20"/></svg></p></section>
 <section id="iscrizione"><h2>Scheda di iscrizione — domanda di ammissione a socio</h2>
-<p>Compila la scheda: premendo invio si prepara una email con i tuoi dati, da inviare all'associazione. La domanda riguarda persona fisica o ente, con informativa privacy da leggere prima dell'invio.</p>
+<p>Compila la scheda: premendo invio la domanda viene mandata in automatico alla email dell'associazione. La domanda riguarda persona fisica o ente, con informativa privacy da leggere prima dell'invio.</p>
 <button type="button" onclick="var f=document.getElementById('scheda-iscrizione');f.style.display=f.style.display==='block'?'none':'block'">Scheda di iscrizione</button><div id="scheda-iscrizione" style="display:none"><form action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="e1a094bf-9dd4-4d2e-888e-f49950da87f2"><input type="hidden" name="subject" value="Domanda di ammissione a socio ORIZZONTE APS"><input type="hidden" name="from_name" value="Sito ORIZZONTE APS">
 <label>Nome e cognome / Ente</label><input id="nome" name="nome" required>
 <label>Tipo</label><select id="tipo" name="tipo"><option>Persona fisica</option><option>Ente</option></select>
@@ -70,7 +70,7 @@ radial-gradient(circle at 50% 45%,#ffaa0022 0 120px,transparent 121px)"></div><h
 <label>Telefono</label><input id="tel" name="tel">
 <label>Perché vuoi aderire a Orizzonte?</label><textarea id="msg" name="msg" rows="4"></textarea>
 <label><input type="checkbox" required style="width:auto"> Ho letto l'informativa privacy e acconsento al trattamento dei dati per la domanda di ammissione.</label>
-<p><button type="submit">Prepara la domanda di iscrizione</button></p></form></div>
+<p><button type="submit">Invia la domanda di iscrizione</button></p></form></div>
 <script>function invia(e){e.preventDefault();var b='Domanda di ammissione a socio ORIZZONTE APS%0D%0ANome/Ente: '+encodeURIComponent(nome.value)+'%0D%0ATipo: '+encodeURIComponent(tipo.value)+'%0D%0AEmail: '+encodeURIComponent(email.value)+'%0D%0ATelefono: '+encodeURIComponent(tel.value)+'%0D%0AMotivazione: '+encodeURIComponent(msg.value);location.href='mailto:orizzonte.savona@libero.it?subject=Domanda%20di%20ammissione%20a%20socio%20ORIZZONTE%20APS&body='+b;return false}</script>
 </section>
 <section id="contatti"><h2>Contatti</h2><p><svg width="120" height="40" viewBox="0 0 120 40" fill="none" stroke="#00b3b8" stroke-width="2"><path d="M0 20Q15 5 30 20T60 20T90 20T120 20"/></svg></p><p><strong>Orizzonte Associazione Culturale APS</strong><br>Sede legale: comune di Savona<br>Codice fiscale: 92123800093</p>
