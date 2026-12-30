@@ -38,8 +38,13 @@ section::after,.card::after{content:"";position:absolute;width:110px;height:110p
 body{font-family:"Palatino Linotype",Palatino,Georgia,serif}
 h2,h3,nav a,summary,button{font-family:"Palatino Linotype",Palatino,Georgia,serif;letter-spacing:.06em;text-transform:uppercase}
 h2{font-weight:normal;border-bottom:3px solid #ffaa00;display:inline-block;padding-bottom:.2rem}
+</style><style>
+#gabbiani{position:fixed;inset:0;pointer-events:none;z-index:999;overflow:hidden;animation:gabbiani-via .8s ease 4.2s forwards}
+#gabbiani svg{position:absolute;left:-15vw;fill:#fff;opacity:.95;animation:volo 4.5s ease-in forwards}
+@keyframes volo{0%{transform:translate(0,0) rotate(-4deg)}50%{transform:translate(55vw,-6vh) rotate(3deg)}100%{transform:translate(120vw,-14vh) rotate(-3deg)}}
+@keyframes gabbiani-via{to{opacity:0;visibility:hidden}}
 </style></head>
-<body><div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0;background:
+<body><div id="gabbiani" aria-hidden="true"><svg viewBox="0 0 100 40" width="110" style="top:12vh;animation-delay:0s;animation-duration:4.2s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg><svg viewBox="0 0 100 40" width="80" style="top:22vh;animation-delay:0.35s;animation-duration:4.0s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg><svg viewBox="0 0 100 40" width="140" style="top:8vh;animation-delay:0.7s;animation-duration:4.5s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg><svg viewBox="0 0 100 40" width="70" style="top:32vh;animation-delay:0.2s;animation-duration:3.8s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg><svg viewBox="0 0 100 40" width="95" style="top:18vh;animation-delay:1.0s;animation-duration:4.3s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg><svg viewBox="0 0 100 40" width="60" style="top:40vh;animation-delay:0.55s;animation-duration:3.9s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg><svg viewBox="0 0 100 40" width="120" style="top:28vh;animation-delay:1.25s;animation-duration:4.4s"><path d="M2 26 Q24 6 48 24 Q52 12 58 24 Q76 6 98 24 Q78 18 60 30 Q52 38 44 30 Q24 18 2 26Z"/></svg></div><script>setTimeout(function(){var g=document.getElementById("gabbiani");if(g)g.remove();},5600);</script><div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0;background:
 radial-gradient(circle at 8% 12%,#00b3b855 0 70px,transparent 71px),
 radial-gradient(circle at 92% 18%,#e6007e44 0 90px,transparent 91px),
 radial-gradient(circle at 15% 78%,#e6007e33 0 60px,transparent 61px),
